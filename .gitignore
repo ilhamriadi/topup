@@ -1,0 +1,96 @@
+# Environment Variables
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build Output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.vuepress/dist/
+
+# Testing
+coverage/
+.nyc_output/
+*.log
+
+# IDE & Editor
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Database
+*.sqlite
+*.db
+data/
+
+# Logs
+logs/
+*.log
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+
+# Uploads
+uploads/
+public/uploads/
+
+# Docker
+docker-compose.override.yml
+
+# Prisma
+backend/prisma/migrations/
+*.prisma-bkup
+
+# Redis
+dump.rdb
+
+# Backup Files
+*.bak
+*.backup
+
+# SSL Certificates
+*.pem
+*.key
+*.crt
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Production Build (optional)
+frontend/build/
+backend/dist/
+
+# Monitoring & Logs
+pm2.logs
+*.pid
+
+# Other
+.editorconfig
+.prettierignore
